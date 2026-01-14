@@ -1,0 +1,126 @@
+/* ========== Body & Layout ========== */
+body {
+    background: #0f172a;
+    color: #fff;
+    min-height: 100vh;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* ========== Sidebar ========== */
+.sidebar {
+    background: #0d1b2a;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.sidebar h4 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 10px 15px;
+    color: #cfd8dc;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #1b263b;
+    color: #fff;
+}
+
+/* Dropdown Styles */
+.sidebar-dropdown .dropdown-menu-custom {
+    display: none;
+    padding-left: 15px;
+}
+
+.sidebar-dropdown.open .dropdown-menu-custom {
+    display: block;
+}
+
+.sidebar-dropdown .arrow {
+    float: right;
+    transition: transform 0.3s;
+}
+
+.sidebar-dropdown.open .arrow {
+    transform: rotate(180deg);
+}
+
+.dropdown-menu-custom a {
+    font-size: 14px;
+    background: transparent;
+    padding: 6px 10px;
+    display: block;
+}
+
+/* ========== Top Navbar ========== */
+.top-navbar {
+    background: #1e293b;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+.user-avatar {
+    width: 35px;
+    height: 35px;
+    font-size: 16px;
+}
+
+/* Dropdown menu for user */
+#dropdownMenu {
+    position: absolute;
+    top: 50px;
+    right: 0;
+    display: none;
+    background: #1b263b;
+    border-radius: 6px;
+    z-index: 10;
+    min-width: 100px;
+}
+
+#dropdownMenu a {
+    display: block;
+    padding: 8px 12px;
+    color: #fff;
+    text-decoration: none;
+}
+
+#dropdownMenu a:hover {
+    background: #6366f1;
+}
+
+/* Analytics cards */
+ .card {
+            background:#1e293b;
+            border:none;
+            border-radius:12px;
+            color:#fff;
+        }
+
+        .dark-input{
+    background:#1e293b!important;
+    color:#fff!important;
+}
+.dark-input::placeholder{color:#c7d2fe}
+.custom-table th{
+    background:#2f4f70;color:#fff;text-align:center
+}
+.custom-table td{
+    background:#0d1b2a;color:#fff;text-align:center
+}
+
+/* Responsive adjustments */
+@media(max-width:768px){
+    .sidebar {
+        min-height: auto;
+    }
+}
